@@ -1,0 +1,18 @@
+<resources>
+    <string name="inc_text">Увеличить</string>
+    <string name="dec_text">Уменьшить</string>
+    <string name="one_hundred_clicks">Сотня! Отличный старт — ты в игре! 🎉</string>
+    <string name="two_hundred_clicks">200! Разогреваемся, темп всё выше! 🔥</string>
+    <string name="three_hundred_clicks">300 кликов! Ты уже в ударе — продолжай! 💪</string>
+    <string name="four_hundred_clicks">400! Ещё немного — и до красивой цифры! ✨</string>
+    <string name="five_hundred_clicks">Полтысячи! Мощный результат, так держать! 🚀</string>
+    <string name="six_hundred_clicks">600! Ты не сбавляешь — это вдохновляет! 👏</string>
+    <string name="seven_hundred_clicks">700 кликов! Отличный ход, двигаемся дальше! 🌟</string>
+    <string name="eight_hundred_clicks">800! Совсем близко к тысяче — ты молодец! 🎯</string>
+    <string name="nine_hundred_clicks">900! Финальный рывок — у тебя всё получается! 🏁</string>
+    <string name="one_thousand_clicks">1000 кликов! Тысяча — это праздник! Ты супер! 🥳</string>
+    <string name="one_thousand_five_hundred_clicks">500! Полторы тысячи — звучит гордо! 🎊</string>
+    <string name="two_thousand_clicks">2000 кликов! Две тысячи — серьёзная высота! 🏆</string>
+    <string name="five_thousand_clicks">5000! Пять тысяч кликов — это уже мастерство! 🧨</string>
+    <string name="ten_thousand_clicks">10 000 кликов! Легендарный результат! Так держать! 👑</string>
+</resources>

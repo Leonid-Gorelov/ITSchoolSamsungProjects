@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name" translatable="false">lesson261124</string>
+    <string name="inc_text">Increase</string>
+    <string name="dec_text">Decrease</string>
+    <string name="one_hundred_clicks">100! Great start — you’re in the game! 🎉</string>
+    <string name="two_hundred_clicks">200! Warming up, and the pace is rising! 🔥</string>
+    <string name="three_hundred_clicks">300 clicks! You’re on a roll — keep going! 💪</string>
+    <string name="four_hundred_clicks">400! Almost at a nice round number! ✨</string>
+    <string name="five_hundred_clicks">Half a thousand! Strong result — keep it up! 🚀</string>
+    <string name="six_hundred_clicks">600! You’re not slowing down — inspiring! 👏</string>
+    <string name="seven_hundred_clicks">700 clicks! Great progress, let’s keep moving! 🌟</string>
+    <string name="eight_hundred_clicks">800! So close to a thousand — nice work! 🎯</string>
+    <string name="nine_hundred_clicks">900! Final stretch — you’ve got this! 🏁</string>
+    <string name="one_thousand_clicks">1000 clicks! One thousand — time to celebrate! You’re awesome! 🥳</string>
+    <string name="one_thousand_five_hundred_clicks">1500! One and a half thousand — that sounds impressive! 🎊</string>
+    <string name="two_thousand_clicks">2000 clicks! Two thousand — a serious milestone! 🏆</string>
+    <string name="five_thousand_clicks">5000! Five thousand clicks — that’s real mastery! 🧨</string>
+    <string name="ten_thousand_clicks">10,000 clicks! Legendary result! Keep it up! 👑</string>
+</resources>
